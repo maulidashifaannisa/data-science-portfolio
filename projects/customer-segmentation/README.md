@@ -1,6 +1,6 @@
 # Customer Segmentation Using RFM Analysis and K-Means Clustering
 
-**Customer Segmentation Based on RFM Analysis and Purchasing Behavior at PT Kreatif Maju Bersama**
+**Customer Segmentation Based on RFM Analysis and Purchasing Behavior at PT XYZ**
 
 ## Project Overview
 
