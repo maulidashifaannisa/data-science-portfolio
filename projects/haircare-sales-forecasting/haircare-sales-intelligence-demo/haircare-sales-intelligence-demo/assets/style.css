@@ -1,0 +1,1392 @@
+
+/* ==========================================================
+   HAIRCARE SALES INTELLIGENCE DASHBOARD
+   PREMIUM EDITORIAL — ENTERPRISE DESIGN SYSTEM
+   ========================================================== */
+
+
+/* ==========================================================
+   1. DESIGN TOKENS
+   ========================================================== */
+
+:root {
+    --burgundy: #511729;
+    --wine: #681F35;
+    --wine-light: #754052;
+
+    --gold: #B08A4C;
+    --gold-light: #D9BD8B;
+
+    --cream: #F7F4EF;
+    --ivory: #FFFCF8;
+    --beige: #F1EAE1;
+
+    --text-primary: #302923;
+    --text-secondary: #74675F;
+    --text-muted: #9A887C;
+
+    --border: #EAE1D8;
+    --border-strong: #DCCFC3;
+
+    --radius-card: 12px;
+    --radius-small: 8px;
+}
+
+
+/* ==========================================================
+   2. GLOBAL APPLICATION
+   ========================================================== */
+
+.stApp {
+    background: var(--cream);
+    color: var(--text-primary);
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 14px;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background: var(--cream);
+}
+
+[data-testid="stHeader"] {
+    background: rgba(247, 244, 239, 0.94);
+}
+
+.main .block-container {
+    max-width: 1440px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+
+/* ==========================================================
+   3. TYPOGRAPHY
+   ========================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--burgundy) !important;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+h1 {
+    font-size: 2.05rem !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.7px;
+    line-height: 1.2 !important;
+    margin-bottom: 0.6rem !important;
+}
+
+h2 {
+    font-size: 1.45rem !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.35px;
+    line-height: 1.35 !important;
+}
+
+h3 {
+    font-size: 1.12rem !important;
+    font-weight: 700 !important;
+    line-height: 1.4 !important;
+}
+
+h4, h5, h6 {
+    font-weight: 650 !important;
+}
+
+p, li {
+    color: var(--text-primary);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+strong, b {
+    color: var(--burgundy);
+    font-weight: 700 !important;
+}
+
+label {
+    color: var(--text-primary) !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+}
+
+
+/* ==========================================================
+   4. SIDEBAR — LIGHT PREMIUM
+   ========================================================== */
+
+[data-testid="stSidebar"] {
+    background: var(--ivory);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    background: transparent;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--burgundy) !important;
+}
+
+[data-testid="stSidebar"] p {
+    color: var(--text-secondary);
+    font-size: 12px;
+}
+
+
+/* ==========================================================
+   5. CAPTIONS AND SUPPORTING TEXT
+   ========================================================== */
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--text-secondary) !important;
+    font-size: 12px !important;
+    font-weight: 450 !important;
+    line-height: 1.6;
+}
+
+small {
+    color: var(--text-muted);
+    font-size: 11px;
+}
+
+
+/* ==========================================================
+   6. KPI / METRIC CARDS
+   ========================================================== */
+
+[data-testid="stMetric"] {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    padding: 17px 18px;
+    box-shadow: 0 2px 8px rgba(48, 37, 31, 0.025);
+    transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+[data-testid="stMetricLabel"] {
+    color: var(--text-secondary) !important;
+    font-size: 11px !important;
+    font-weight: 650 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--burgundy) !important;
+    font-size: 1.8rem !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+}
+
+
+/* ==========================================================
+   7. CONTENT CONTAINERS
+   ========================================================== */
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+    box-shadow: none;
+}
+
+[data-testid="stVerticalBlock"] {
+    gap: 0.85rem;
+}
+
+
+/* ==========================================================
+   8. PLOTLY CHARTS
+   ========================================================== */
+
+[data-testid="stPlotlyChart"] {
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+[data-testid="stPlotlyChart"] .modebar {
+    opacity: 0.4;
+}
+
+[data-testid="stPlotlyChart"] .modebar:hover {
+    opacity: 1;
+}
+
+
+/* ==========================================================
+   9. DATAFRAME AND TABLE
+   ========================================================== */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-small);
+    overflow: hidden;
+    background: var(--ivory);
+}
+
+[data-testid="stDataFrame"] th {
+    font-weight: 700 !important;
+}
+
+[data-testid="stDataFrame"] td {
+    font-weight: 450 !important;
+}
+
+
+/* ==========================================================
+   10. INPUT FIELDS
+   ========================================================== */
+
+[data-testid="stWidgetLabel"] p {
+    color: var(--text-secondary) !important;
+    font-size: 12px !important;
+    font-weight: 600 !important;
+}
+
+.stTextInput input,
+.stNumberInput input,
+.stDateInput input,
+.stSelectbox div[data-baseweb="select"] {
+    background: var(--ivory) !important;
+    border: 1px solid var(--border-strong) !important;
+    border-radius: var(--radius-small) !important;
+    color: var(--text-primary) !important;
+    font-size: 13px !important;
+}
+
+.stTextInput input:focus,
+.stNumberInput input:focus,
+.stDateInput input:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 0 1px var(--gold) !important;
+}
+
+
+/* ==========================================================
+   11. BUTTONS
+   ========================================================== */
+
+.stButton > button {
+    background: var(--burgundy);
+    color: var(--ivory) !important;
+    border: 1px solid var(--burgundy);
+    border-radius: var(--radius-small);
+    padding: 9px 17px;
+    font-size: 13px;
+    font-weight: 650 !important;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.stButton > button:hover {
+    background: var(--wine-light);
+    border-color: var(--wine-light);
+    color: #FFFFFF !important;
+    transform: translateY(-1px);
+}
+
+
+/* ==========================================================
+   12. EXPANDER
+   ========================================================== */
+
+[data-testid="stExpander"] {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-card);
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--burgundy) !important;
+    font-size: 13px;
+    font-weight: 650 !important;
+}
+
+
+/* ==========================================================
+   13. ALERTS
+   ========================================================== */
+
+[data-testid="stAlert"] {
+    border-radius: var(--radius-small);
+    font-size: 13px;
+}
+
+
+/* ==========================================================
+   14. DIVIDER
+   ========================================================== */
+
+hr {
+    border: none;
+    height: 1px;
+    background: var(--border);
+    margin: 1.2rem 0;
+}
+
+
+/* ==========================================================
+   15. SCROLLBAR
+   ========================================================== */
+
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #CDBFB2;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--gold);
+}
+
+
+/* ==========================================================
+   16. TEXT SELECTION
+   ========================================================== */
+
+::selection {
+    background: var(--wine);
+    color: #FFFFFF;
+}
+
+
+/* ==========================================================
+   17. SIDEBAR — HAIRCARE IDENTITY
+   ========================================================== */
+
+/* SIDEBAR BACKGROUND */
+
+section[data-testid="stSidebar"] {
+    background: #FFFCF9 !important;
+    border-right: 1px solid #E9DCD1 !important;
+}
+
+section[data-testid="stSidebar"] > div {
+    background: #FFFCF9 !important;
+}
+
+/* SIDEBAR CONTENT */
+
+section[data-testid="stSidebar"] [data-testid="stSidebarContent"] {
+    height: 100% !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    padding: 15px 12px 20px !important;
+    box-sizing: border-box !important;
+}
+
+/* IDENTITY WRAPPER */
+
+.hc-sidebar-layout {
+    position: static !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 0 12px !important;
+    padding: 0 3px !important;
+    transform: none !important;
+}
+
+/* BRAND HEADER */
+
+.hc-brand-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+    box-sizing: border-box;
+}
+
+/* H LOGO */
+
+.hc-logo {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #641B32;
+    color: #FFFCF9 !important;
+    border: 1px solid rgba(100, 27, 50, 0.1);
+    border-radius: 10px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 23px;
+    font-weight: 800;
+    line-height: 1;
+}
+
+/* BRAND TEXT */
+
+.hc-brand-heading {
+    min-width: 0;
+    flex: 1;
+}
+
+.hc-brand-name {
+    color: #641B32;
+    font-size: 17px;
+    font-weight: 850;
+    letter-spacing: 0.7px;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+}
+
+.hc-brand-subtitle {
+    color: #947C75;
+    font-size: 8px;
+    font-weight: 750;
+    letter-spacing: 1px;
+    margin-top: 4px;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.hc-year {
+    flex-shrink: 0;
+    background: #EFE1D6;
+    color: #641B32;
+    padding: 5px 7px;
+    border-radius: 5px;
+    font-size: 9px;
+    font-weight: 800;
+}
+
+/* BRAND DIVIDER */
+
+.hc-divider {
+    height: 1px;
+    background: #E9DCD1;
+    margin: 14px 0 13px;
+}
+
+
+/* ==========================================================
+   18. SIDEBAR — MAIN MENU
+   CLEAN MINIMALIST NAVIGATION
+   ========================================================== */
+
+/* MAIN MENU LABEL */
+
+section[data-testid="stSidebar"] .hc-section-title {
+    color: #806B64 !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.4px !important;
+    line-height: 1.5 !important;
+    margin: 9px 0 13px !important;
+    padding: 0 10px !important;
+}
+
+/* NAVIGATION CONTAINER */
+
+section[data-testid="stSidebar"] [data-testid="stSidebarNav"] {
+    padding: 12px 10px 14px !important;
+    border-bottom: 1px solid #E9DCD1;
+}
+
+/* PAGE LINK SPACING */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] {
+    width: 100%;
+    margin: 5px 0 !important;
+}
+
+/* MENU DEFAULT */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] {
+    display: flex !important;
+    align-items: center !important;
+    gap: 13px !important;
+
+    width: 100% !important;
+    min-height: 49px !important;
+    box-sizing: border-box !important;
+
+    padding: 12px 14px !important;
+    margin: 0 !important;
+
+    background: transparent !important;
+    border: 1px solid transparent !important;
+    border-radius: 9px !important;
+
+    color: #51443F !important;
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    font-size: 14.5px !important;
+    font-weight: 650 !important;
+    line-height: 1.5 !important;
+
+    box-shadow: none !important;
+    text-decoration: none !important;
+
+    transition: background 0.2s ease, color 0.2s ease !important;
+}
+
+/* MENU TEXT */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a p,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] p {
+    color: inherit !important;
+    font-size: 14.5px !important;
+    font-weight: inherit !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+}
+
+/* MENU ICON */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a svg,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"] svg {
+    width: 20px !important;
+    height: 20px !important;
+    color: inherit !important;
+    flex-shrink: 0 !important;
+}
+
+/* HOVER MENU */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"]:hover {
+    background: #F4EDE6 !important;
+    border-color: transparent !important;
+    color: #511729 !important;
+}
+
+/* ACTIVE PAGE */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"],
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="page"],
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="true"],
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="true"] {
+
+    background: #641B32 !important;
+    background-color: #641B32 !important;
+
+    border: 1px solid #641B32 !important;
+    border-radius: 9px !important;
+
+    color: #FFFCF9 !important;
+    font-weight: 750 !important;
+
+    box-shadow: 0 2px 7px rgba(81, 23, 41, 0.12) !important;
+}
+
+/* ACTIVE TEXT */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] p,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="page"] p,
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="true"] p,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="true"] p {
+
+    color: #FFFCF9 !important;
+    font-weight: 750 !important;
+}
+
+/* ACTIVE ICON */
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="page"] svg,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="page"] svg,
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a[aria-current="true"] svg,
+section[data-testid="stSidebar"] a[data-testid="stPageLink-NavLink"][aria-current="true"] svg {
+
+    color: #FFFCF9 !important;
+    fill: none !important;
+}
+
+
+/* ==========================================================
+   19. SIDEBAR — PROJECT INFORMATION
+   ========================================================== */
+
+.hc-project-info {
+    width: 100%;
+    box-sizing: border-box;
+    background: #F8F0EA;
+    border: 1px solid #E9DCD1;
+    border-radius: 12px;
+    padding: 14px 13px;
+    margin-top: 15px;
+    color: #39272B;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* SECTION LABEL */
+
+.hc-project-label {
+    color: #947C75;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 8px;
+}
+
+/* COMPANY */
+
+.hc-company {
+    color: #641B32;
+    font-size: 13px;
+    font-weight: 750;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+}
+
+.hc-description {
+    color: #806D63;
+    font-size: 10px;
+    font-weight: 500;
+    margin-top: 3px;
+    line-height: 1.5;
+}
+
+/* DATA PERIOD */
+
+.hc-period {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 13px;
+    padding-top: 10px;
+    border-top: 1px solid #E9DCD1;
+}
+
+.hc-period-label {
+    color: #947C75;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.hc-period-value {
+    color: #641B32;
+    font-size: 10px;
+    font-weight: 750;
+}
+
+
+/* ==========================================================
+   20. SIDEBAR — FOOTER
+   ========================================================== */
+
+.hc-footer {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 14px;
+    padding: 0 3px 4px;
+    text-align: center;
+}
+
+.hc-footer-divider {
+    height: 1px;
+    background: #E9DCD1;
+    margin-bottom: 10px;
+}
+
+.hc-footer-year {
+    color: #947C75;
+    font-size: 8px;
+    font-weight: 650;
+    letter-spacing: 0.6px;
+    line-height: 1.5;
+}
+
+
+/* ==========================================================
+   21. RESPONSIVE
+   ========================================================== */
+
+@media (max-width: 768px) {
+
+    .main .block-container {
+        padding: 1.2rem 1rem 2rem;
+    }
+
+    h1 {
+        font-size: 1.75rem !important;
+    }
+
+    h2 {
+        font-size: 1.3rem !important;
+    }
+
+    h3 {
+        font-size: 1.05rem !important;
+    }
+
+    p, li {
+        font-size: 13px;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 13px;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 1.5rem !important;
+    }
+
+    .hc-logo {
+        width: 38px;
+        height: 38px;
+        min-width: 38px;
+        font-size: 21px;
+    }
+
+    .hc-brand-name {
+        font-size: 15px;
+    }
+}
+
+
+/* ==========================================================
+   22. SALES TREND PERIOD SELECTOR
+   ========================================================== */
+
+[data-testid="stSegmentedControl"] {
+    width: fit-content;
+    margin-left: auto !important;
+    margin-right: 0 !important;
+    display: flex;
+    justify-content: flex-end;
+}
+
+
+/* =========================================
+   HAIRCARE SIDEBAR - MODERN CORPORATE UI
+========================================= */
+
+section[data-testid="stSidebar"] {
+    background: #FFFCFA;
+    border-right: 1px solid #EDE3DE;
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1.35rem 1rem 1rem 1rem;
+}
+
+/* Remove unnecessary vertical spacing */
+section[data-testid="stSidebar"] [data-testid="stVerticalBlock"] {
+    gap: 0.65rem;
+}
+
+/* BRAND HEADER */
+.hc-sidebar-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 3px 17px 3px;
+}
+
+.hc-logo {
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+    border-radius: 13px;
+    background: #711A36;
+    color: #FFFFFF;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 800;
+    box-shadow: 0 4px 10px rgba(113, 26, 54, 0.13);
+}
+
+.hc-brand {
+    flex: 1;
+    min-width: 0;
+}
+
+.hc-brand-name {
+    color: #711A36;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+    line-height: 1.3;
+}
+
+.hc-brand-subtitle {
+    color: #98766F;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.35px;
+    margin-top: 3px;
+}
+
+.hc-year {
+    background: #F2E4DA;
+    color: #711A36;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 7px 9px;
+    border-radius: 7px;
+}
+
+/* DIVIDER & SECTION LABEL */
+.hc-sidebar-divider {
+    height: 1px;
+    background: #E8D8D0;
+    margin: 0 0 17px 0;
+}
+
+.hc-menu-label {
+    color: #98766F;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    padding: 0 8px;
+    margin-bottom: 5px;
+}
+
+/* NAVIGATION LINKS */
+section[data-testid="stSidebar"] [data-testid="stPageLink"] {
+    margin: 0 !important;
+}
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+    min-height: 43px;
+    padding: 9px 11px !important;
+    border-radius: 9px;
+    color: #49363A !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+section[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover {
+    background: #F5EAE7 !important;
+    color: #711A36 !important;
+}
+
+
+/* ============================================================
+   PROJECT INFORMATION CARD
+   ============================================================ */
+
+.hc-project-card {
+    margin-top: 38px;
+    padding: 17px 15px;
+    background: #FFFCF9;
+    border: 1px solid #E9DED5;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(75, 37, 37, 0.035);
+    box-sizing: border-box;
+}
+
+.hc-project-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #98766F;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.1px;
+    margin-bottom: 17px;
+}
+
+.hc-project-dot {
+    width: 7px;
+    height: 7px;
+    min-width: 7px;
+    border-radius: 50%;
+    background: #C9A36A;
+}
+
+.hc-project-company {
+    color: #641B32;
+    font-size: 12px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.hc-project-description {
+    color: #8F7C78;
+    font-size: 11px;
+    line-height: 1.5;
+    margin-top: 5px;
+}
+
+.hc-project-separator {
+    height: 1px;
+    background: #E9DED5;
+    margin: 16px 0 13px;
+}
+
+.hc-period-heading {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #A18B83;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 7px;
+}
+
+.hc-period-icon {
+    color: #C9A36A;
+    font-size: 13px;
+}
+
+.hc-period-value {
+    display: inline-block;
+    background: #F8F0EC;
+    color: #641B32;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 7px 9px;
+    border-radius: 6px;
+}
+
+/* FOOTER */
+
+.hc-sidebar-footer {
+    margin-top: 24px;
+    color: #A18F89;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+.hc-footer-divider {
+    height: 1px;
+    background: #E8D8D0;
+    margin-bottom: 15px;
+}
+
+.hc-footer-text {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hc-project-card {
+        margin-top: 25px;
+    }
+}
+
+
+/* =====================================================
+   HAIRCARE SALES INTELLIGENCE
+   ELEGANT LUXURY - COMPACT SIDEBAR
+===================================================== */
+
+:root {
+    --hc-burgundy: #761C3B;
+    --hc-burgundy-dark: #5D142D;
+    --hc-burgundy-soft: #963D5B;
+
+    --hc-ivory: #FFFCFA;
+    --hc-cream: #F8F1ED;
+    --hc-blush: #F4E6E4;
+    --hc-gold: #B58A61;
+
+    --hc-text: #3F3035;
+    --hc-muted: #927D80;
+    --hc-border: #EADBD5;
+}
+
+/* =========================
+   SIDEBAR BASE
+========================= */
+
+section[data-testid="stSidebar"] {
+    background: var(--hc-ivory);
+    border-right: 1px solid var(--hc-border);
+}
+
+section[data-testid="stSidebar"] > div {
+    padding: 1rem 0.9rem 1rem 0.9rem;
+}
+
+/* Compact vertical spacing */
+section[data-testid="stSidebar"]
+[data-testid="stVerticalBlock"] {
+    gap: 0.42rem;
+}
+
+/* =========================
+   BRAND CARD
+========================= */
+
+.hc-brand-card {
+    position: relative;
+    overflow: hidden;
+    padding: 15px 12px;
+    margin-bottom: 17px;
+
+    background: linear-gradient(
+        135deg,
+        #F8ECE9 0%,
+        #FFF9F6 55%,
+        #F2E1DE 100%
+    );
+
+    border: 1px solid #F0DFDA;
+    border-radius: 14px;
+}
+
+.hc-brand-card::after {
+    content: "";
+    position: absolute;
+    width: 105px;
+    height: 105px;
+    right: -43px;
+    top: -58px;
+
+    border: 1px solid rgba(118, 28, 59, 0.10);
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+.hc-brand-top {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+}
+
+.hc-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 43px;
+    height: 43px;
+    min-width: 43px;
+
+    color: #FFFFFF;
+    background: linear-gradient(
+        145deg,
+        #842744,
+        #5D142D
+    );
+
+    border-radius: 12px;
+
+    font-size: 24px;
+    font-weight: 800;
+
+    box-shadow: 0 4px 10px rgba(93, 20, 45, 0.16);
+}
+
+.hc-brand-copy {
+    flex: 1;
+    min-width: 0;
+}
+
+.hc-brand-name {
+    color: var(--hc-burgundy);
+    font-size: 16px;
+    font-weight: 850;
+    letter-spacing: 1.1px;
+    line-height: 1.3;
+}
+
+.hc-brand-subtitle {
+    color: #98777C;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1.15px;
+    margin-top: 3px;
+    white-space: nowrap;
+}
+
+.hc-year {
+    padding: 6px 8px;
+    color: var(--hc-burgundy);
+    background: #F0DDD7;
+    border-radius: 7px;
+
+    font-size: 9px;
+    font-weight: 800;
+}
+
+/* =========================
+   WORKSPACE HEADING
+========================= */
+
+.hc-menu-heading {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 0 8px;
+    margin: 0 0 7px 0;
+
+    color: #9A777A;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: 1.45px;
+}
+
+.hc-menu-line {
+    flex: 1;
+    height: 1px;
+    background: #EADBD5;
+}
+
+/* =========================
+   NAVIGATION LINKS
+========================= */
+
+/* Default: inactive menu */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] {
+    margin: 0 !important;
+}
+
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a {
+    display: flex !important;
+    align-items: center;
+
+    min-height: 43px;
+    padding: 9px 11px !important;
+    margin: 2px 0 !important;
+
+    border-radius: 9px !important;
+    border: 1px solid transparent !important;
+
+    background: transparent !important;
+    color: #5C454B !important;
+
+    font-size: 12px !important;
+    font-weight: 650 !important;
+
+    text-decoration: none !important;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+/* Inactive icons */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a svg {
+    color: #A16E7C !important;
+    width: 17px !important;
+    height: 17px !important;
+}
+
+/* Hover: inactive menu */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a:hover {
+    background: #F6EAE8 !important;
+    color: var(--hc-burgundy) !important;
+    transform: translateX(2px);
+}
+
+/* Active page */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a[aria-current="page"] {
+    background: linear-gradient(
+        110deg,
+        #761C3B,
+        #8A3150
+    ) !important;
+
+    color: #FFFFFF !important;
+    border-color: transparent !important;
+
+    box-shadow: 0 4px 11px rgba(118, 28, 59, 0.15);
+
+    font-weight: 750 !important;
+}
+
+/* Active icon */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a[aria-current="page"] svg {
+    color: #FFFFFF !important;
+}
+
+/* Active hover */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a[aria-current="page"]:hover {
+    background: linear-gradient(
+        110deg,
+        #761C3B,
+        #8A3150
+    ) !important;
+
+    color: #FFFFFF !important;
+    transform: translateX(2px);
+}
+
+/* Keyboard accessibility */
+section[data-testid="stSidebar"]
+[data-testid="stPageLink"] a:focus-visible {
+    outline: 2px solid var(--hc-gold) !important;
+    outline-offset: 2px;
+}
+
+/* =========================
+   PROJECT INFORMATION CARD
+========================= */
+
+.hc-project-card {
+    margin-top: 29px;
+    padding: 15px 13px;
+
+    background: linear-gradient(
+        145deg,
+        #FFFFFF,
+        #FFFAF7
+    );
+
+    border: 1px solid var(--hc-border);
+    border-radius: 12px;
+
+    box-shadow: 0 3px 12px rgba(83, 40, 49, 0.035);
+}
+
+.hc-project-heading {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    margin-bottom: 13px;
+
+    color: #987B7D;
+    font-size: 9px;
+    font-weight: 850;
+    letter-spacing: 1.05px;
+}
+
+.hc-project-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--hc-gold);
+    box-shadow: 0 0 0 3px #F7EEE7;
+}
+
+.hc-project-company {
+    color: var(--hc-burgundy);
+    font-size: 11px;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.hc-project-description {
+    margin-top: 4px;
+    color: var(--hc-muted);
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.hc-project-separator {
+    height: 1px;
+    margin: 13px 0 11px;
+    background: #F0E5E0;
+}
+
+.hc-period-heading {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    color: #987B7D;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.75px;
+}
+
+.hc-period-icon {
+    color: var(--hc-gold);
+    font-size: 16px;
+    line-height: 1;
+}
+
+.hc-period-value {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 7px 9px;
+
+    background: #F7EAE7;
+    border-radius: 7px;
+
+    color: var(--hc-burgundy);
+    font-size: 10px;
+    font-weight: 800;
+}
+
+/* =========================
+   SIDEBAR FOOTER
+========================= */
+
+.hc-sidebar-footer {
+    margin-top: 19px;
+    padding: 0 2px;
+}
+
+.hc-footer-divider {
+    width: 100%;
+    height: 1px;
+    background: #EADBD5;
+    margin-bottom: 12px;
+}
+
+.hc-footer-text {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+    color: #A18E8B;
+    font-size: 8px;
+    font-weight: 650;
+    letter-spacing: 0.35px;
+}
+
+.hc-footer-dot {
+    color: var(--hc-gold);
+}
+
+/* =========================
+   SIDEBAR RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+    section[data-testid="stSidebar"] > div {
+        padding: 0.85rem 0.75rem;
+    }
+
+    .hc-brand-name {
+        font-size: 15px;
+    }
+
+    .hc-project-card {
+        margin-top: 22px;
+    }
+}
