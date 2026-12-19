@@ -4,7 +4,7 @@
 
 ## Project Overview
 
-This project focuses on customer segmentation using transaction data from PT Kreatif Maju Bersama. The main objective is to identify groups of customers based on their purchasing behavior and transaction characteristics.
+This project focuses on customer segmentation using transaction data from PT XYZ. The main objective is to identify groups of customers based on their purchasing behavior and transaction characteristics.
 
 The analysis applies Recency, Frequency, and Monetary (RFM) analysis combined with K-Means Clustering to discover meaningful customer segments. The results can provide insights into customer purchasing patterns and support data-driven business strategies.
 
@@ -119,7 +119,6 @@ The resulting segments can support business initiatives such as:
 | Category | Details |
 |---|---|
 | Project Name | Customer Segmentation |
-| Organization | PT Kreatif Maju Bersama |
 | Project Type | Data Science Project |
 | Domain | Customer Analytics |
 | Main Method | RFM Analysis and K-Means Clustering |
